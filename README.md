@@ -8,7 +8,7 @@
 
 ## Index
 
-For an overview of the game mechanics, see [How to Play](rules.md).
+For an overview of the game mechanics, see [How to Play](rulings/).
 
 
 <br>
